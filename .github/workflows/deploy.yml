@@ -6,6 +6,11 @@ on:
     branches:
       - main
 
+# The deploy step pushes the built site to the gh-pages branch,
+# so the workflow token needs write access to repository contents.
+permissions:
+  contents: write
+
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
@@ -13,23 +18,24 @@ jobs:
     steps:
       # Checkout the repository
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # Setup Node.js
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
+          cache: npm
 
-      # Install dependencies
+      # Install exact dependencies from package-lock.json
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       # Build the project
       - name: Build project
         run: npm run build
 
-      # Deploy to GitHub pages
+      # Publish dist/ to the gh-pages branch
       - name: Deploy to GitHub pages
         uses: peaceiris/actions-gh-pages@v4
         with:
