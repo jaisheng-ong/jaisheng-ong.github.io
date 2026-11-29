@@ -1,0 +1,26 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleContactOptions",
+            "locales": {
+                "en": {
+                    "title": null,
+                    "description": null
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "contact_ids": [
+                    "email",
+                    "phone",
+                    "address",
+                    "linkedin",
+                    "github"
+                ]
+            },
+            "items": null
+        }
+    ]
+}

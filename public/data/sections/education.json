@@ -1,0 +1,62 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleTimeline",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {
+                        "year": 2022,
+                        "month": 7
+                    },
+                    "dateEnd": {
+                        "year": 2024,
+                        "month": 4
+                    },
+                    "img": "images/places/cincy-logo.jpg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "Software Engineering Technology (A.A.S. program)",
+                            "description": "Attended before transferring to the University of Cincinnati for a B.S. in Computer Science. GPA <strong>3.74</strong>. Coursework: System Analysis & Design, Object-Oriented Programming, Visual Basic Programming, Database Design.",
+                            "province": "Cincinnati",
+                            "country": "OH",
+                            "institution": "Cincinnati State Technical and Community College",
+                            "tags": []
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": {
+                        "year": 2024,
+                        "month": 7
+                    },
+                    "dateEnd": {
+                        "string": "expected_graduation"
+                    },
+                    "img": "images/places/uc-logo.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "B.S. Computer Science",
+                            "description": "GPA <strong>3.57</strong> · <strong>Dean's List</strong>. Coursework: Data Structures, Software Engineering, Database Design & Development.",
+                            "province": "Cincinnati",
+                            "country": "OH",
+                            "institution": "University of Cincinnati",
+                            "tags": []
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

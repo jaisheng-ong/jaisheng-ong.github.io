@@ -1,0 +1,109 @@
+{
+    "sections": [
+        {
+            "id": "about",
+            "categoryId": "home",
+            "jsonPath": "/sections/cover.json",
+            "faIcon": "fa-solid fa-address-card",
+            "type": "centered",
+            "locales": {
+                "en": {
+                    "title": "Hey, I'm *Jay*!",
+                    "title_short": "Hey, I'm *Jay*!",
+                    "description": null,
+                    "nav_label": "About"
+                }
+            }
+        },
+        {
+            "id": "experience",
+            "categoryId": "background",
+            "jsonPath": "/sections/experience.json",
+            "faIcon": "fa-solid fa-briefcase",
+            "type": "column",
+            "locales": {
+                "en": {
+                    "title": "*Professional* Experience",
+                    "title_short": null,
+                    "description": "Where the work happened.",
+                    "nav_label": "Experience"
+                }
+            }
+        },
+        {
+            "id": "education",
+            "categoryId": "background",
+            "jsonPath": "/sections/education.json",
+            "faIcon": "fa-solid fa-graduation-cap",
+            "type": "column",
+            "locales": {
+                "en": {
+                    "title": "*Education*",
+                    "title_short": null,
+                    "description": "Two programs, one direction.",
+                    "nav_label": "Education"
+                }
+            }
+        },
+        {
+            "id": "projects",
+            "categoryId": "showcase",
+            "jsonPath": "/sections/portfolio.json",
+            "faIcon": "fa-solid fa-diagram-project",
+            "type": "column",
+            "locales": {
+                "en": {
+                    "title": "*Projects* & Case Studies",
+                    "title_short": "*Projects*",
+                    "description": "Click a project to read the full case study: problem, interfaces, transformation, evidence and my role.",
+                    "nav_label": "Projects"
+                }
+            }
+        },
+        {
+            "id": "skills",
+            "categoryId": "showcase",
+            "jsonPath": "/sections/skills.json",
+            "faIcon": "fa-solid fa-tools",
+            "type": "column",
+            "locales": {
+                "en": {
+                    "title": "*Capabilities*",
+                    "title_short": null,
+                    "description": "Tools and methods used across the projects and roles above.",
+                    "nav_label": "Capabilities"
+                }
+            }
+        },
+        {
+            "id": "certifications",
+            "categoryId": "more",
+            "jsonPath": "/sections/achievements.json",
+            "faIcon": "fa-solid fa-award",
+            "type": "column",
+            "locales": {
+                "en": {
+                    "title": "*Certifications* & Languages",
+                    "title_short": "*Certifications*",
+                    "description": null,
+                    "nav_label": "Certifications"
+                }
+            }
+        },
+        {
+            "id": "contact",
+            "categoryId": "more",
+            "jsonPath": "/sections/contact.json",
+            "faIcon": "fa-solid fa-envelope",
+            "type": "column",
+            "locales": {
+                "en": {
+                    "title": "Get in *touch*",
+                    "title_short": "*Contact*",
+                    "description": "Open to Summer 2027 co-op and internship roles in machine learning, data and software engineering.",
+                    "nav_label": "Contact"
+                }
+            }
+        }
+    ]
+}

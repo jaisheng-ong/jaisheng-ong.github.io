@@ -1,24 +1,32 @@
 {
-  "name": "portfolio",
-  "version": "1.0.0",
-  "description": "A personal portfolio website showcasing my education, work experience, projects, and technical skills as a Computer Science student at the University of Cincinnati.",
-  "main": "index.js",
+  "name": "jaisheng-ong-portfolio",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist",
+    "resume:clear": "node npm/npm-resume-clear.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/jaisheng-ong/jaisheng-ong-portfolio.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/jaisheng-ong/jaisheng-ong-portfolio/issues"
-  },
-  "homepage": "https://github.com/jaisheng-ong/jaisheng-ong-portfolio#readme",
   "dependencies": {
-    "devicons": "^2.0.1"
+    "@emailjs/browser": "^4.4.1",
+    "@fortawesome/fontawesome-free": "^6.4.0",
+    "@popperjs/core": "^2.11.7",
+    "bootstrap": "^5.2.3",
+    "chart.js": "^4.4.8",
+    "emailjs": "^4.0.3",
+    "gh-pages": "^6.3.0",
+    "primeicons": "^7.0.0",
+    "swiper": "^14.2.0",
+    "vue": "^3.2.47",
+    "vue-chartjs": "^5.3.2",
+    "vue-router": "^4.2.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.3",
+    "sass": "^1.62.1",
+    "vite": "^6.2.5"
   }
 }

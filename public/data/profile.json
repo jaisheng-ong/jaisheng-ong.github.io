@@ -1,0 +1,62 @@
+{
+    "name": "Jaisheng Ong",
+    "profilePictureUrl": "images/pictures/JaiSheng-Photo.jpg",
+    "locales": {
+        "en": {
+            "role": "CS · AI/ML"
+        }
+    },
+    "contactOptions": [
+        {
+            "id": "address",
+            "faIcon": "fa-regular fa-map",
+            "href": null,
+            "locales": {
+                "en": {
+                    "value": "Cincinnati, OH",
+                    "valueShort": "Cincinnati, OH"
+                }
+            }
+        },
+        {
+            "id": "email",
+            "value": "ongjs@mail.uc.edu",
+            "valueShort": "ongjs@mail.uc.edu",
+            "faIcon": "fa-regular fa-envelope",
+            "href": "mailto:ongjs@mail.uc.edu",
+            "copy": true
+        },
+        {
+            "id": "phone",
+            "value": "+1 (513) 918-9488",
+            "valueShort": "(513) 918-9488",
+            "faIcon": "fa-solid fa-phone",
+            "href": "tel:+15139189488",
+            "copy": true
+        },
+        {
+            "id": "linkedin",
+            "value": "linkedin.com/in/jaisheng-ong",
+            "valueShort": "jaisheng-ong",
+            "faIcon": "fa-brands fa-linkedin",
+            "href": "https://linkedin.com/in/jaisheng-ong",
+            "copy": false
+        },
+        {
+            "id": "github",
+            "value": "github.com/jaisheng-ong",
+            "valueShort": "jaisheng-ong",
+            "faIcon": "fa-brands fa-github",
+            "href": "https://github.com/jaisheng-ong",
+            "copy": false
+        },
+        {
+            "id": "download_resume",
+            "value": "",
+            "valueShort": "",
+            "faIcon": "fa-solid fa-file-pdf",
+            "href": "/pdf/resume.pdf",
+            "copy": false
+        }
+    ]
+}
