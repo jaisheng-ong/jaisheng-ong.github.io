@@ -64,4 +64,4 @@ Earlier static-HTML versions are kept in git history and under the `v1-sidebar` 
 
 ## Credits
 
-Built on the Vue Resume Template by Ryan Balieiro ([github.com/ryanbalieiro/vue-resume-template](https://github.com/ryanbalieiro/vue-resume-template)), released under the MIT license.
+Built on the Vue Resume Template by Ryan Balieiro ([github.com/ryanbalieiro/vue-resume-template](https://github.com/ryanbalieiro/vue-resume-template)), released under the MIT license. See [`LICENSE`](LICENSE). The license covers the code; personal content (text, photo, resume) is © Jaisheng Ong.

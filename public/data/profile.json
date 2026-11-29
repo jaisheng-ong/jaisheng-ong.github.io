@@ -3,7 +3,8 @@
     "profilePictureUrl": "images/pictures/JaiSheng-Photo.jpg",
     "locales": {
         "en": {
-            "role": "CS · AI/ML"
+            "role": "CS · AI/ML",
+            "credits": "© 2026 Jaisheng Ong"
         }
     },
     "contactOptions": [
