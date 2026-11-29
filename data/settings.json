@@ -1,0 +1,13 @@
+{
+    "preloaderEnabled": true,
+    "navToggleEnabled": true,
+    "desktopOneSectionAtATime": true,
+    "supportedLanguages": [
+        {
+            "name": "English",
+            "id": "en",
+            "flagUrl": "images/flags/en-us.png",
+            "default": true
+        }
+    ]
+}

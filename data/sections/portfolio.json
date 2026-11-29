@@ -1,0 +1,170 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticlePortfolio",
+            "locales": {
+                "en": {
+                    "title": null,
+                    "category_all": "All",
+                    "category_mbse": "MBSE & Knowledge Graphs",
+                    "category_ml": "AI / ML",
+                    "category_software": "Software",
+                    "category_engineering": "Product Engineering"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "",
+                    "fallbackFaIcon": "fa-solid fa-water",
+                    "fallbackFaIconColor": "#15803d",
+                    "category": "ml",
+                    "locales": {
+                        "en": {
+                            "title": "Wastewater COD Forecast",
+                            "description": "<em>Ming Chi University of Technology, Taiwan · Machine Learning Research Intern · Jan 2026 – May 2026</em><br><br><strong>Problem.</strong> MCUT's wastewater facility records sensor readings across its treatment stages. The target, <strong>chemical oxygen demand (COD)</strong>, is highly volatile, and the dataset is small: too small for most deep-learning approaches to generalize.<br><br><strong>Interfaces.</strong><ul><li>Raw plant <strong>sensor data</strong>, mapped to the physical treatment stages it measures.</li><li>Plant process context from the facility, used to interpret what each feature means.</li></ul><strong>Transformation.</strong><ul><li><strong>Preprocessing:</strong> mapped raw feature semantics to treatment stages and resolved missing values.</li><li><strong>Feature selection:</strong> pruned multicollinear predictors with <strong>VIF</strong>.</li><li><strong>Time-series features:</strong> a <strong>2D-state Kalman filter</strong> and <strong>ARIMA</strong> one-step-ahead forecasting de-noised sensor volatility without temporal leakage.</li><li><strong>Model comparison:</strong> trained an <strong>Extra Trees</strong> regressor and benchmarked it against an <strong>LSTM</strong> tuned with <strong>Optuna</strong> Bayesian optimization.</li></ul><strong>Evidence.</strong><ul><li>Engineered features lifted model <strong>R² from ~0.2 to ~0.9</strong>.</li><li>Extra Trees was <strong>3× more compute-efficient</strong> and more stable across runs than the LSTM, which had too few samples to generalize. That makes it a fit for small-scale edge deployment.</li><li>Documented the ablation study, feature progression and compute-cost analysis in an <strong>IEEE-formatted paper</strong>.</li></ul><strong>My role.</strong> Owned the pipeline end to end, from preprocessing and feature engineering through model comparison and the written paper.",
+                            "tags": [
+                                "Python",
+                                "Kalman filter",
+                                "ARIMA",
+                                "Extra Trees",
+                                "LSTM",
+                                "Optuna",
+                                "PyCaret",
+                                "Jupyter"
+                            ]
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 2,
+                    "img": "",
+                    "fallbackFaIcon": "fa-solid fa-diagram-project",
+                    "fallbackFaIconColor": "#0e7490",
+                    "category": "mbse",
+                    "locales": {
+                        "en": {
+                            "title": "SysML v2 ↔ Knowledge Graph Thread",
+                            "description": "<em>Siemens Digital Industries Software · Software Development Intern · Aug 2026 – Dec 2026</em><br><br><strong>Problem.</strong> Systems engineering models are authored in <strong>SysML v2</strong>, while related product data lives in other tools and formats, including Siemens graph data from <strong>Xpedition</strong> and <strong>Opcenter</strong>. Moving a model between representations is only useful if its meaning survives: the same parts, relationships and attributes on both sides.<br><br><strong>Interfaces.</strong><ul><li><strong>SysML v2 models</strong>: the systems-engineering source of truth.</li><li><strong>RDF knowledge graph</strong>: a shared representation that can be queried (<strong>SPARQL</strong>) and validated (<strong>SHACL</strong>).</li><li>Native <strong>Xpedition-MBE</strong> and <strong>Opcenter</strong> RDF graphs: real product graphs not originally authored in SysML v2.</li></ul><strong>Transformation.</strong><ul><li><strong>Round trip:</strong> converted an Adaptive Cruise Control SysML v2 model into a knowledge graph, then regenerated SysML v2 from it to test whether meaning is preserved.</li><li><strong>Real product graphs:</strong> applied the <strong>KG → SysML v2</strong> path to Xpedition and Opcenter data, and extended it to recognize each input's data format.</li><li><strong>Shared with the team:</strong> produced demo videos and architecture diagrams so peers could run the pipeline on their own model data.</li></ul><strong>Evidence.</strong><ul><li>Round trip retained <strong>99.99% of facts</strong>.</li><li>A partner team's triple-by-triple check recovered <strong>97.5% of 300K+ triples</strong> from native product graphs.</li></ul><strong>My role.</strong> Extended the bidirectional converter in <strong>Python</strong> (<strong>rdflib</strong>), ran the round-trip quality checks, and created the material that let teammates reuse it.<br><br><em>Details are kept high level to respect confidentiality.</em>",
+                            "tags": [
+                                "SysML v2",
+                                "RDF",
+                                "SPARQL",
+                                "SHACL",
+                                "rdflib",
+                                "Python"
+                            ]
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 3,
+                    "img": "",
+                    "fallbackFaIcon": "fa-solid fa-comments",
+                    "fallbackFaIconColor": "#14171c",
+                    "category": "software",
+                    "locales": {
+                        "en": {
+                            "title": "webMessenger",
+                            "description": "<em>University of Cincinnati team project · Deployment & data layer · May 2026 – Aug 2026</em><br><br><strong>Problem.</strong> Ship a Messenger-style chat app that works in the browser in real time, with accounts, group and private conversations, and presence, as a <strong>5-person Agile team</strong> in <strong>two sprints</strong>, without letting bad input reach the database.<br><br><strong>Interfaces.</strong><ul><li><strong>Browser client:</strong> HTML, CSS, JavaScript, Bootstrap, jQuery.</li><li><strong>Real-time channel:</strong> <strong>Socket.io</strong> between client and server.</li><li><strong>Server:</strong> <strong>Node.js + Express</strong>.</li><li><strong>Storage:</strong> <strong>MongoDB Atlas</strong> for users and chat history.</li><li><strong>Delivery:</strong> <strong>Azure App Services</strong> with <strong>GitHub Actions</strong> CI/CD.</li></ul><strong>Build.</strong><ul><li><strong>Features:</strong> authenticated group chat, private 1-on-1 messaging with history, typing indicators and live user presence.</li><li><strong>Deployment:</strong> owned Azure App Services deployment and GitHub Actions CI/CD pipelines across <strong>3 branches</strong>.</li><li><strong>Data layer:</strong> integrated the MongoDB layer connecting the server and storage stack for Sprint 2.</li><li><strong>Defense in depth:</strong> client-side checks, server-side re-validation and MongoDB schema validation, plus <strong>bcrypt</strong> hashing, CSP headers and <strong>DOMPurify</strong> against XSS, NoSQL injection and credential attacks.</li></ul><strong>Evidence.</strong><ul><li><strong>14 features</strong> delivered across 2 sprints.</li><li><strong>3 validation layers</strong>: client, server and database schema.</li></ul><strong>My role.</strong> Owned cloud deployment and CI/CD, integrated the MongoDB data layer for Sprint 2, and contributed to the layered security approach.",
+                            "tags": [
+                                "Node.js",
+                                "Express",
+                                "Socket.io",
+                                "MongoDB Atlas",
+                                "Azure",
+                                "GitHub Actions"
+                            ]
+                        }
+                    },
+                    "links": [
+                        {
+                            "faIcon": "fa-solid fa-globe",
+                            "href": "https://uc-se-sm26-team23.github.io/",
+                            "stringKey": "view_live_site"
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "img": "",
+                    "fallbackFaIcon": "fa-solid fa-person-shelter",
+                    "fallbackFaIconColor": "#5b6270",
+                    "category": "engineering",
+                    "locales": {
+                        "en": {
+                            "title": "Sleep-Sack Duo",
+                            "description": "<em>2024 · Team lead</em><br><br>Led a team of <strong>4</strong> through a full prototyping cycle to reduce infant mortality among homeless families in San Jose, CA. We built a dual-purpose <strong>insulated jacket with a sleeping-bag extension</strong> and baby holder, and delivered a working proof of concept within one semester.<ul><li>Met every design target: <strong>10°F</strong> warmth retention, <strong>5-minute</strong> water resistance and <strong>10 lb</strong> load capacity.</li></ul>",
+                            "tags": [
+                                "Prototyping",
+                                "Product engineering",
+                                "Team leadership"
+                            ]
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 5,
+                    "img": "images/portfolio/oop-logo.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "category": "software",
+                    "locales": {
+                        "en": {
+                            "title": "Ski & Snowboard Rental System",
+                            "description": "<em>2023</em><br><br>A <strong>Python OOP</strong> rental system with hourly, daily and weekly pricing, family discounts and coupon codes.",
+                            "tags": [
+                                "Python",
+                                "OOP"
+                            ]
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 6,
+                    "img": "images/portfolio/oop-logo.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "category": "software",
+                    "locales": {
+                        "en": {
+                            "title": "Employee Discount Calculator",
+                            "description": "<em>2023</em><br><br>A <strong>Python</strong> program that computes employee discounts by tenure, status and annual limits, with per-employee and summary reports.",
+                            "tags": [
+                                "Python"
+                            ]
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 7,
+                    "img": "images/portfolio/vb-logo.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "category": "software",
+                    "locales": {
+                        "en": {
+                            "title": "Passenger & Employee Management",
+                            "description": "<em>2022</em><br><br>A <strong>Visual Basic + SQL</strong> login system with role-based validation for passengers and employees.",
+                            "tags": [
+                                "Visual Basic",
+                                "SQL"
+                            ]
+                        }
+                    },
+                    "links": []
+                }
+            ]
+        }
+    ]
+}

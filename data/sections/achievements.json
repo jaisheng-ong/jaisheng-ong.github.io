@@ -1,0 +1,151 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleThread",
+            "locales": {
+                "en": {
+                    "title": "Certifications"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {
+                        "year": 2025,
+                        "month": 4
+                    },
+                    "fallbackFaIcon": "fa-brands fa-google",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "Google Prompting Essentials",
+                            "description": "Prompt design for generative AI tools.",
+                            "institution": "Google · Coursera"
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 2,
+                    "dateStart": {
+                        "year": 2025,
+                        "month": 9
+                    },
+                    "fallbackFaIcon": "fa-solid fa-language",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "EF SET English Certificate",
+                            "description": "Scored <strong>66/100</strong> (C1 Advanced).",
+                            "institution": "EF SET"
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 3,
+                    "dateStart": {
+                        "year": 2026,
+                        "month": 0
+                    },
+                    "fallbackFaIcon": "fa-brands fa-python",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "Python for Data Science, AI & Development",
+                            "description": "Python for data analysis and AI applications.",
+                            "institution": "IBM · Coursera"
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 4,
+                    "dateStart": {
+                        "year": 2026,
+                        "month": 1
+                    },
+                    "fallbackFaIcon": "fa-solid fa-brain",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "Foundations of Machine Learning",
+                            "description": "Core supervised and unsupervised learning concepts.",
+                            "institution": "Fractal Analytics · Coursera"
+                        }
+                    },
+                    "links": []
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleSkills",
+            "locales": {
+                "en": {
+                    "title": "Languages"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "max_items_per_line": 3,
+                "transparent_item_icon_background": true,
+                "small_icons": true,
+                "chart": null
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": null,
+                    "img": "images/flags/en-us.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "en": {
+                            "title": "English",
+                            "description": "Fluent",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": null,
+                    "img": "images/flags/zh.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "en": {
+                            "title": "Mandarin Chinese",
+                            "description": "Fluent",
+                            "level": null
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": null,
+                    "img": "images/flags/ml.png",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "percentage": null,
+                    "locales": {
+                        "en": {
+                            "title": "Bahasa Melayu",
+                            "description": "Fluent",
+                            "level": null
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

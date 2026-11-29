@@ -1,0 +1,127 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleTimeline",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "dateStart": {
+                        "year": 2025,
+                        "month": 4
+                    },
+                    "dateEnd": {
+                        "year": 2025,
+                        "month": 7
+                    },
+                    "img": "images/places/aubot-logo.jpg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "Software Engineer Intern",
+                            "description": "Reviewed and tested advanced <strong>Python</strong> course material for an online education platform.",
+                            "list": {
+                                "title": null,
+                                "items": [
+                                    "Reduced lesson publishing time by <strong>30%</strong> by auditing and correcting <strong>120+</strong> technical, grammar and clarity errors across <strong>10+</strong> advanced Python course documents.",
+                                    "Wrote <strong>automated test scripts</strong> that caught incorrect solution methods, and contributed targeted fixes through <strong>Git</strong> pull requests in a shared codebase."
+                                ]
+                            },
+                            "province": null,
+                            "country": "Remote",
+                            "institution": "Aubot",
+                            "tags": [
+                                "Python",
+                                "Git",
+                                "Automated testing"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "dateStart": {
+                        "year": 2026,
+                        "month": 0
+                    },
+                    "dateEnd": {
+                        "year": 2026,
+                        "month": 4
+                    },
+                    "img": "images/places/mcut-logo.jpg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "Machine Learning Research Intern",
+                            "description": "Built an end-to-end machine learning pipeline in <strong>Python</strong> to predict highly volatile industrial wastewater metrics.",
+                            "list": {
+                                "title": null,
+                                "items": [
+                                    "Engineered time-series features with a <strong>2D-state Kalman filter</strong> and <strong>ARIMA</strong> one-step-ahead forecasting, de-noising sensor volatility without temporal leakage and lifting model <strong>R² from ~0.2 to ~0.9</strong>.",
+                                    "Benchmarked an <strong>Extra Trees</strong> regressor against an <strong>Optuna</strong>-tuned <strong>LSTM</strong>, and wrote up the study as an <strong>IEEE-formatted paper</strong>."
+                                ]
+                            },
+                            "province": "Taipei",
+                            "country": "Taiwan",
+                            "institution": "Ming Chi University of Technology",
+                            "tags": [
+                                "Python",
+                                "Kalman filter",
+                                "ARIMA",
+                                "Extra Trees",
+                                "Optuna",
+                                "PyCaret"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "dateStart": {
+                        "year": 2026,
+                        "month": 7
+                    },
+                    "dateEnd": {
+                        "year": 2026,
+                        "month": 11
+                    },
+                    "img": "images/places/siemens-logo.jpg",
+                    "fallbackFaIcon": null,
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "Software Development Intern (MBSE & Knowledge Graphs)",
+                            "description": "Worked on the pipelines that move engineering models between <strong>SysML v2</strong> and <strong>RDF knowledge graphs</strong>, and measured how much of each model survives the trip.",
+                            "list": {
+                                "title": null,
+                                "items": [
+                                    "Extended a bidirectional <strong>SysML v2 ↔ RDF Knowledge Graph</strong> converter in <strong>Python</strong> (<strong>rdflib, SPARQL, SHACL</strong>).",
+                                    "Round-tripped an Adaptive Cruise Control model, retaining <strong>99.99% of facts</strong>.",
+                                    "Applied the <strong>KG → SysML v2</strong> path to native <strong>Xpedition-MBE</strong> (electronics design) and <strong>Opcenter</strong> (manufacturing) RDF graphs; a partner team's triple-by-triple check recovered <strong>97.5% of 300K+ triples</strong>."
+                                ]
+                            },
+                            "province": "Mason",
+                            "country": "OH",
+                            "institution": "Siemens Digital Industries Software",
+                            "tags": [
+                                "SysML v2",
+                                "RDF",
+                                "SPARQL",
+                                "SHACL",
+                                "rdflib",
+                                "Python"
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

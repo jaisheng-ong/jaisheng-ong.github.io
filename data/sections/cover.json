@@ -1,0 +1,47 @@
+{
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleProfile",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "contact_list_ids": [
+                    "address",
+                    "email"
+                ],
+                "contact_circles_ids": [
+                    "linkedin",
+                    "github"
+                ]
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "locales": {
+                        "en": {
+                            "description": "I am a Computer Science undergraduate at the <strong>University of Cincinnati</strong>, with work spanning <strong>machine learning</strong>, <strong>software engineering</strong> and <strong>model-based systems engineering</strong>, with involvement of AI into both work and learning."
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "locales": {
+                        "en": {
+                            "description": "<strong>Before.</strong> At <strong>Ming Chi University of Technology</strong>, I developed a model that forecasts water quality at an industrial wastewater facility to give plant operators early alerts; pairing Kalman filtering with Extra Trees proved more stable and <strong>3× more efficient</strong> than LSTMs on the small dataset. At <strong>Aubot</strong>, I reviewed and wrote Python data-structures course material, speeding up materials deployment by <strong>30%</strong>. I have also extended a SysML v2 ↔ knowledge graph converter at <strong>Siemens Digital Industries Software.</strong> During my time in UC, I deployed a real-time messenger with a five-person Agile team."
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "locales": {
+                        "en": {
+                            "description": "<strong>Next.</strong> As I continue my studies, I am exploring several directions, including <strong>AI/ML</strong>, data systems and research-driven development, while building the technical foundation for deeper specialization."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
