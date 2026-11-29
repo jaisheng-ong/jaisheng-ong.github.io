@@ -93,12 +93,12 @@ div.thread-item-circle {
     justify-content: center;
     z-index: 2;
 
-    background-color: lighten($article-thread-line-color, 4%);
-    color: lighten($article-thread-line-color, 20%);
+    background-color: var(--theme-light-4-l4);
+    color: var(--theme-light-4-l20);
     border-radius: 100%;
 
     &-fill {
-        background-color: lighten($article-thread-line-color, 20%);
+        background-color: var(--theme-light-4-l20);
         border-radius: 100%;
     }
 
@@ -124,7 +124,7 @@ li.thread-item-trailing {
     min-height: 0;
 
     div.thread-item-circle {
-        background-color: lighten($article-thread-line-color, 3%);
+        background-color: var(--theme-light-4-l3);
         &-fill { display: none; }
 
         @each $breakpoint, $multiplier in $article-thread-scale-multipliers {

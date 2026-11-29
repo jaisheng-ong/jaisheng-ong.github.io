@@ -211,8 +211,8 @@ div.skills-item-progress-display {
     ));
 
     width: 100%;
-    background-color: rgba($dark, 0.05);
-    border: 1px solid rgba(black, 0.1);
+    background-color: var(--theme-tint);
+    border: 1px solid var(--theme-hairline);
     padding: 1px;
 
     div.skills-item-progress-display-fill {

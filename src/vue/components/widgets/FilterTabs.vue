@@ -61,7 +61,7 @@ button.btn {
     outline: none !important;
     box-shadow: none !important;
     border-color: $default-section-background!important;
-    background-color: darken($default-section-background, 2%);
+    background-color: var(--theme-bg-d2);
     color: $light-7;
     transition: 0.1s background-color ease-out;
 
@@ -70,12 +70,12 @@ button.btn {
     }
 
     &:hover {
-        background-color: darken($default-section-background, 5%);
+        background-color: var(--theme-bg-d5);
         color: black;
     }
 
     &:focus, &:active {
-        background-color: darken($default-section-background, 7%);
+        background-color: var(--theme-bg-d7);
         color: black;
     }
 

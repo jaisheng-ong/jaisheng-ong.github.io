@@ -185,14 +185,14 @@ input, textarea {
 
 /** --------------- COLORS --------------- **/
 input, textarea {
-    background-color: lighten($default-section-background, 3%);
+    background-color: var(--theme-bg-l3);
     border-color: $light-3;
     border-width: 2px;
     color: $dark;
     transition: none;
 
     &:focus {
-        background-color: lighten($default-section-background, 4%);
+        background-color: var(--theme-bg-l4);
         border-color: $primary;
         color: $dark;
         box-shadow: none;
@@ -201,7 +201,7 @@ input, textarea {
 
 span.input-group-attach {
     transition: 0.1s color ease-out;
-    background-color: lighten($light-3, 1%);
+    background-color: var(--theme-light-3-l1);
     border-color: $light-3;
     color: $light-7;
 }

@@ -3,6 +3,10 @@
         <div class="nav-sidebar-footer-language-picker-wrapper">
             <LanguagePicker :shrink="shrink"/>
         </div>
+        <div class="nav-sidebar-footer-theme-toggle-wrapper">
+            <ThemeToggle :shrink="shrink"/>
+            <CursorToggle :shrink="shrink"/>
+        </div>
         <div v-if="!shrink && credits"
              class="nav-sidebar-footer-credits">
             <span v-html="credits"/>
@@ -12,6 +16,8 @@
 
 <script setup>
 import LanguagePicker from "/src/vue/components/widgets/LanguagePicker.vue"
+import ThemeToggle from "/src/vue/components/widgets/ThemeToggle.vue"
+import CursorToggle from "/src/vue/components/widgets/CursorToggle.vue"
 
 const props = defineProps({
     credits: String,
@@ -40,6 +46,17 @@ div.nav-sidebar-footer-language-picker-wrapper {
     padding-bottom: 5px;
     @media (max-height: 650px) {
         padding-bottom: 0;
+    }
+}
+
+div.nav-sidebar-footer-theme-toggle-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding-bottom: 10px;
+    @media (max-height: 650px) {
+        padding-bottom: 4px;
     }
 }
 

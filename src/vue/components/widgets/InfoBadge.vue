@@ -21,8 +21,8 @@ div.info-badge {
     align-items: center;
     justify-content: start;
 
-    background-color: lighten($default-section-background, 3%);
-    border: 1px solid rgba(black, 0.1);
+    background-color: var(--theme-bg-l3);
+    border: 1px solid var(--theme-hairline);
     border-radius: $default-border-radius;
     white-space: nowrap;
 

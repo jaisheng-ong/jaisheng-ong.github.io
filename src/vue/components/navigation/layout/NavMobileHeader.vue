@@ -10,6 +10,9 @@
 
         <LanguagePicker :shrink="true"
                         :class="utils.isChromeOS() ? `language-picker-left` : `language-picker-right`"/>
+
+        <ThemeToggle :shrink="true"
+                     class="nav-mobile-header-theme-toggle"/>
     </nav>
 </template>
 
@@ -17,6 +20,7 @@
 import {inject} from "vue"
 import NavProfileCard from "/src/vue/components/navigation/layout/NavProfileCard.vue"
 import LanguagePicker from "/src/vue/components/widgets/LanguagePicker.vue"
+import ThemeToggle from "/src/vue/components/widgets/ThemeToggle.vue"
 import {useUtils} from "/src/composables/utils.js"
 
 const utils = useUtils()
@@ -38,6 +42,12 @@ nav.nav-mobile-header {
     }
 
     position: relative;
+}
+
+.nav-mobile-header-theme-toggle {
+    position: absolute;
+    top: 8px;
+    right: 8px;
 }
 
 div.language-picker {

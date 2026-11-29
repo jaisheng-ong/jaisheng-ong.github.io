@@ -1,3 +1,27 @@
+/** ------------ THEMES (light / dark) ----------------- **/
+@mixin emit-theme($map) {
+    @each $key, $value in $map {
+        --theme-#{$key}: #{$value};
+    }
+}
+
+:root {
+    @include emit-theme($theme-light);
+    color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+    @include emit-theme($theme-dark);
+    color-scheme: dark;
+    /* Lighter teal so links and accents keep contrast on the dark background */
+    --bs-primary: var(--theme-primary);
+    --bs-primary-rgb: var(--theme-primary-rgb);
+    --bs-link-color: var(--theme-primary);
+    --bs-link-hover-color: #{lighten(#38b2cf, 10%)};
+    --bs-body-color: var(--theme-text);
+    --bs-body-bg: var(--theme-bg);
+}
+
 /** ------------ BODY ----------------- **/
 html {
     scroll-padding-top: 0;
@@ -29,4 +53,33 @@ body.body-nav-contrast {
 /** ----------- SHADOWS ---------------- **/
 .trace-shadow {
     box-shadow: rgba(0, 0, 0, 0.1) 5px 5px, rgba(10, 10, 10, 0.15) 10px 10px;
+}
+/** Dark theme: image-based project icons (some are dark artwork) sit on a light tile **/
+:root[data-theme="dark"] .portfolio-icon-view img {
+    background-color: #e9ecef;
+    border-radius: 25%;
+}
+
+/** Dark theme: content links and round social buttons need more contrast **/
+:root[data-theme="dark"] {
+    a.link-darkened {
+        color: var(--theme-primary);
+        &:hover { color: #{lighten(#38b2cf, 10%)}; }
+    }
+
+    a.social-link-color-dark {
+        &:not(:hover) {
+            background-color: #343a42;
+            border-color: #343a42;
+        }
+    }
+}
+
+/** Optional gauntlet cursor (toggled by CursorToggle.vue). Mouse devices only.
+    PNG first (all modern browsers), .cur as a fallback. Hotspot is the fingertip at (0, 0). **/
+@media (hover: hover) and (pointer: fine) {
+    :root[data-cursor="gauntlet"],
+    :root[data-cursor="gauntlet"] * {
+        cursor: url("/images/cursors/gauntlet.png") 0 0, url("/images/cursors/gauntlet.cur"), auto !important;
+    }
 }

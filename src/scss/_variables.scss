@@ -20,9 +20,13 @@ $danger: #d91c1c;
 $light: #fcfcfc;
 
 /** Layout Colors **/
-$default-section-background: #f7f7f4;
+/* Content-area colors are CSS custom properties so the light/dark toggle can swap them
+   at runtime. The values for both themes live in the $theme-light / $theme-dark maps
+   below and are emitted in _layout.scss. SCSS color functions (lighten, darken, rgba)
+   can't take var(), so every derived shade has its own entry in the maps. */
+$default-section-background: var(--theme-bg);
 $loader-background: #0b0d10;
-$text-default-color: #14171c;
+$text-default-color: var(--theme-text);
 
 /** Nav Colors **/
 $nav-background: #14171c;
@@ -42,14 +46,14 @@ $nav-contrast-30: rgba($nav-contrast, 0.3);
 $nav-contrast-20: rgba($nav-contrast, 0.2);
 $nav-contrast-10: rgba($nav-contrast, 0.1);
 
-/** Light Shades **/
-$light-1: #f8f9fa;
-$light-2: #e9ecef;
-$light-3: #dee2e6;
-$light-4: #ced4da;
-$light-5: #adb5bd;
-$light-6: #6c757d;
-$light-7: #495057;
+/** Light Shades (muted text and borders; swapped per theme) **/
+$light-1: var(--theme-light-1);
+$light-2: var(--theme-light-2);
+$light-3: var(--theme-light-3);
+$light-4: var(--theme-light-4);
+$light-5: var(--theme-light-5);
+$light-6: var(--theme-light-6);
+$light-7: var(--theme-light-7);
 
 $light-shades-palette: (
     $light-1,
@@ -59,6 +63,65 @@ $light-shades-palette: (
     $light-5,
     $light-6,
     $light-7,
+);
+
+/** Theme palettes **/
+$_bg-light: #f7f7f4;
+$_l3-light: #dee2e6;
+$_l4-light: #ced4da;
+$theme-light: (
+    "bg": $_bg-light,
+    "bg-l3": lighten($_bg-light, 3%),
+    "bg-l4": lighten($_bg-light, 4%),
+    "bg-d1": darken($_bg-light, 1%),
+    "bg-d2": darken($_bg-light, 2%),
+    "bg-d5": darken($_bg-light, 5%),
+    "bg-d7": darken($_bg-light, 7%),
+    "text": #14171c,
+    "primary": #0e7490,
+    "primary-rgb": "14, 116, 144",
+    "hairline": rgba(black, 0.1),
+    "tint": rgba(black, 0.05),
+    "light-1": #f8f9fa,
+    "light-2": #e9ecef,
+    "light-3": $_l3-light,
+    "light-4": $_l4-light,
+    "light-5": #adb5bd,
+    "light-6": #6c757d,
+    "light-7": #495057,
+    "light-3-l1": lighten($_l3-light, 1%),
+    "light-3-l2": lighten($_l3-light, 2%),
+    "light-4-l3": lighten($_l4-light, 3%),
+    "light-4-l4": lighten($_l4-light, 4%),
+    "light-4-l20": lighten($_l4-light, 20%),
+);
+
+$_bg-dark: #181b20;
+$theme-dark: (
+    "bg": $_bg-dark,
+    "bg-l3": #1f2329,
+    "bg-l4": #22262c,
+    "bg-d1": #1c2025,
+    "bg-d2": #1f2329,
+    "bg-d5": #272c33,
+    "bg-d7": #2e333b,
+    "text": #e4e7eb,
+    "primary": #38b2cf,
+    "primary-rgb": "56, 178, 207",
+    "hairline": rgba(white, 0.12),
+    "tint": rgba(white, 0.05),
+    "light-1": #1d2126,
+    "light-2": #262a30,
+    "light-3": #30353c,
+    "light-4": #3d434b,
+    "light-5": #78808a,
+    "light-6": #a0a7b0,
+    "light-7": #c4cad1,
+    "light-3-l1": #33383f,
+    "light-3-l2": #363b42,
+    "light-4-l3": #444a52,
+    "light-4-l4": #474d55,
+    "light-4-l20": #6b727b,
 );
 
 /** Layout Constraints **/
@@ -108,7 +171,7 @@ $article-thread-circle-base-size: 32px;
 
 /** Chart JS Customization **/
 :root {
-    --chart-js-border-color: #{$default-section-background};
+    --chart-js-border-color: var(--theme-bg);
     --chart-js-hover-border-color: #{$light};
     --nav-background-color: #{$nav-background};
 }

@@ -110,7 +110,7 @@ div.portfolio-item {
 
     width: 100%;
     height: 100%;
-    background-color: darken($default-section-background, 1%);
+    background-color: var(--theme-bg-d1);
     border-radius: 30px;
     @include media-breakpoint-down(sm) {
         border-radius: 15px;
@@ -219,7 +219,7 @@ div.portfolio-item-content-wrapper {
         border: none;
         padding: 0;
         background-color: transparent;
-        color: $dark;
+        color: $text-default-color;
         font-weight: bold;
         font-size: calc(var(--base-title-size) * var(--proportion));
         margin-top: calc(19px * var(--proportion));

@@ -39,7 +39,7 @@ const style = computed(() => {
 div.progress {
     height: 5px;
     border-radius: $default-border-radius;
-    background-color: lighten($light-3, 2%);
+    background-color: var(--theme-light-3-l2);
 }
 
 div.progress-bar {

@@ -76,8 +76,8 @@ const _toDisplayFormat = (value) => {
 .article-not-found-viewer {
     display: flex;
     flex-direction: column;
-    background-color: rgba(black, 0.05);
-    border: 1px solid rgba(black, 0.1);
+    background-color: var(--theme-tint);
+    border: 1px solid var(--theme-hairline);
     border-radius: 5px;
     padding: 15px;
     overflow-x: auto;

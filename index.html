@@ -1,6 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <!-- Apply saved preferences before first paint: light/dark theme (or the OS setting) and custom cursor -->
+        <script>
+            (function () {
+                var saved = null
+                try { saved = localStorage.getItem('theme') } catch (e) {}
+                var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+                if (dark) document.documentElement.setAttribute('data-theme', 'dark')
+
+                // Optional gauntlet cursor (off unless the visitor turned it on)
+                var cursor = null
+                try { cursor = localStorage.getItem('cursor') } catch (e) {}
+                if (cursor === 'gauntlet') document.documentElement.setAttribute('data-cursor', 'gauntlet')
+            })()
+        </script>
         <meta charset="UTF-8" />
         <link rel="icon" type="image/svg+xml" href="/images/icons/tomato.svg" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
