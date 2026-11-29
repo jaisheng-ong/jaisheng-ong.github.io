@@ -1,6 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <!-- Apply saved preferences before first paint: light/dark theme (or the OS setting) and custom cursor -->
+        <script>
+            (function () {
+                var saved = null
+                try { saved = localStorage.getItem('theme') } catch (e) {}
+                var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+                if (dark) document.documentElement.setAttribute('data-theme', 'dark')
+
+                // Optional gauntlet cursor (off unless the visitor turned it on)
+                var cursor = null
+                try { cursor = localStorage.getItem('cursor') } catch (e) {}
+                if (cursor === 'gauntlet') document.documentElement.setAttribute('data-cursor', 'gauntlet')
+            })()
+        </script>
         <meta charset="UTF-8" />
         <link rel="icon" type="image/svg+xml" href="/images/icons/tomato.svg" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
@@ -22,8 +36,8 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-      <script type="module" crossorigin src="/assets/index-CuY56vyW.js"></script>
-      <link rel="stylesheet" crossorigin href="/assets/index-CG4xI48R.css">
+      <script type="module" crossorigin src="/assets/index-D90r9d8b.js"></script>
+      <link rel="stylesheet" crossorigin href="/assets/index-4I6fDAuM.css">
     </head>
     <body style="background-color:#0b0d10">
         <div id="app"></div>
