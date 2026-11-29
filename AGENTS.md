@@ -65,6 +65,7 @@ Keep these if you ever pull upstream template updates:
 - `src/vue/components/navigation/sidebar/NavSidebar.vue` + `NavSidebarFooter.vue`: the sidebar credit line is hidden when `profile.json` has no `credits`. The template credit lives in `README.md` → Credits instead, so keep it there.
 - `index.html`: title, meta description, Google Analytics (`G-J62L4X7MQD`), fonts.
 - **One section at a time on desktop:** `public/data/settings.json` → `"desktopOneSectionAtATime": true`. This is read in `src/models/Settings.js` and applied in `src/vue/stack/LocationManager.vue` (`_onViewportChanged`). Set it to `false` to restore the template's single scrolling page. Each section has its own URL hash (`#experience`, `#projects`…). `NavigationWrapper.vue` hides the in-page section pills on desktop because the sidebar already lists every section.
+- `src/vue/components/widgets/FilterTabs.vue`: project filter tabs use `flex: 1 1 0; min-width: 0`, so any number of categories shares the row. The template's `min-width: 25%` cut off a 5th tab.
 - `src/vue/stack/Resume.vue`: **removed** the upstream `onMounted` hook that POSTed every page view (with the site URL) to `admin.ryanbalieiro.com`. Google Analytics is the only analytics. Don't re-add third-party beacons.
 
 ## Verification before handing back

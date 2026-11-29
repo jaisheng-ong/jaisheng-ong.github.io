@@ -49,13 +49,15 @@ div.btn-group {
 
 button.btn {
     @include generate-dynamic-styles-with-hash((
-        xxxl: (padding: 0.3rem 2rem),
-        sm: (padding: 0.3rem 0)
+        xxxl: (padding: 0.3rem 1rem),
+        sm: (padding: 0.3rem 0.25rem)
     ));
 
     border-radius: 30px;
     border-width: 2px;
-    min-width: 25%;
+    /* Share the row evenly so every category fits (template default was min-width: 25%, which hid a 5th tab) */
+    flex: 1 1 0;
+    min-width: 0;
     outline: none !important;
     box-shadow: none !important;
     border-color: $default-section-background!important;
@@ -65,7 +67,6 @@ button.btn {
 
     @include media-breakpoint-down(md) {
         border-width: 1px;
-        min-width: 15%;
     }
 
     &:hover {
