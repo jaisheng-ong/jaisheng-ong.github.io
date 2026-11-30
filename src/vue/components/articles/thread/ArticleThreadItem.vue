@@ -13,6 +13,7 @@
                         v-html="localize(item.locales, 'title')"/>
 
                     <InlineInfoList :items="[{
+                        img: item.img,
                         faIcon: item.fallbackFaIcon || 'fa-regular fa-building',
                         visibility: location,
                         value: location

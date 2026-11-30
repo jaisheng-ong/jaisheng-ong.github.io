@@ -2,13 +2,21 @@
     <ul v-if="items.length"
         class="inline-info-list text-1">
         <li v-for="item in items">
-            <i :class="`${item.faIcon}`"/>
+            <img v-if="item.img"
+                 :src="utils.resolvePath(item.img)"
+                 alt=""
+                 class="inline-info-list-img">
+            <i v-else :class="`${item.faIcon}`"/>
             <span v-html="item.value"/>
         </li>
     </ul>
 </template>
 
 <script setup>
+import {useUtils} from "/src/composables/utils.js"
+
+const utils = useUtils()
+
 const props = defineProps({
     items: Array
 })
@@ -38,6 +46,17 @@ ul.inline-info-list {
     i {
         margin-right: 5px;
         text-align: center;
+    }
+
+    // White tile keeps dark wordmarks (e.g. Fractal) readable in dark mode.
+    img.inline-info-list-img {
+        height: 1.4em;
+        width: auto;
+        margin-right: 6px;
+        padding: 3px 5px;
+        vertical-align: middle;
+        background-color: #fff;
+        border-radius: 4px;
     }
 
     span {
