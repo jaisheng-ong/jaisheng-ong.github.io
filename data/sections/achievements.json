@@ -19,6 +19,7 @@
                         "year": 2025,
                         "month": 4
                     },
+                    "img": "images/places/google-logo.png",
                     "fallbackFaIcon": "fa-brands fa-google",
                     "fallbackFaIconColor": null,
                     "locales": {
@@ -36,6 +37,7 @@
                         "year": 2025,
                         "month": 9
                     },
+                    "img": "images/places/efset-logo.png",
                     "fallbackFaIcon": "fa-solid fa-language",
                     "fallbackFaIconColor": null,
                     "locales": {
@@ -53,6 +55,7 @@
                         "year": 2026,
                         "month": 0
                     },
+                    "img": "images/places/ibm-wordmark.png",
                     "fallbackFaIcon": "fa-brands fa-python",
                     "fallbackFaIconColor": null,
                     "locales": {
@@ -70,6 +73,7 @@
                         "year": 2026,
                         "month": 1
                     },
+                    "img": "images/places/fractal-wordmark.png",
                     "fallbackFaIcon": "fa-solid fa-brain",
                     "fallbackFaIconColor": null,
                     "locales": {
@@ -77,6 +81,24 @@
                             "title": "Foundations of Machine Learning",
                             "description": "Core supervised and unsupervised learning concepts.",
                             "institution": "Fractal Analytics · Coursera"
+                        }
+                    },
+                    "links": []
+                },
+                {
+                    "id": 5,
+                    "dateStart": {
+                        "year": 2026,
+                        "month": 11
+                    },
+                    "img": "images/places/siemens-wordmark.png",
+                    "fallbackFaIcon": "fa-solid fa-sitemap",
+                    "fallbackFaIconColor": null,
+                    "locales": {
+                        "en": {
+                            "title": "Introduction to Model-Based Systems Engineering",
+                            "description": "Systems thinking, lifecycle stages, the Siemens iMBSE framework, and modeling languages (SysML, OPM, ARCADIA/Capella).",
+                            "institution": "Siemens Software · Coursera"
                         }
                     },
                     "links": []
