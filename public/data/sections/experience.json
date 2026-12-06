@@ -97,12 +97,12 @@
                     "fallbackFaIconColor": null,
                     "locales": {
                         "en": {
-                            "title": "Software Development Intern (MBSE & Knowledge Graphs)",
+                            "title": "Software Development Intern",
                             "description": "Worked on the pipelines that move engineering models between <strong>SysML v2</strong> and <strong>RDF knowledge graphs</strong>, and measured how much of each model survives the trip.",
                             "list": {
                                 "title": null,
                                 "items": [
-                                    "Extended a bidirectional <strong>SysML v2 ↔ RDF Knowledge Graph</strong> converter in <strong>Python</strong> (<strong>rdflib, SPARQL, SHACL</strong>).",
+                                    "Extended a bidirectional <strong>SysML v2 ↔ RDF Knowledge Graph</strong> conversion pipeline through research and self-directed experiments.",
                                     "Round-tripped an Adaptive Cruise Control model, retaining <strong>99.99% of facts</strong>.",
                                     "Applied the <strong>KG → SysML v2</strong> path to native <strong>Xpedition-MBE</strong> (electronics design) and <strong>Opcenter</strong> (manufacturing) RDF graphs; a partner team's triple-by-triple check recovered <strong>97.5% of 300K+ triples</strong>."
                                 ]
