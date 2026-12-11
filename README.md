@@ -1,6 +1,6 @@
 # Ong Jai Sheng — Portfolio
 
-Personal portfolio of a Computer Science student at the University of Cincinnati working on MBSE, knowledge graphs and AI engineering.
+Personal portfolio of a Computer Science student at the University of Cincinnati working on machine learning, knowledge graphs and AI engineering.
 
 **Live site:** [jaisheng-ong.github.io](https://jaisheng-ong.github.io/)
 
